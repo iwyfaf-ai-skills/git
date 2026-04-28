@@ -1,0 +1,13 @@
+{
+  "name": "@iwyfaf-ai-skills/git",
+  "version": "1.0.0",
+  "description": "AI skills for Git",
+  "author": "iWatchYouFromAfar",
+  "skills": {
+    "typescript": {
+      "description": "Git commit skills for enterprise-grade development.",
+      "path": "./git-commit/SKILL.md",
+      "version": "2026.4.28"
+    }
+  }
+}
